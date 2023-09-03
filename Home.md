@@ -4,3 +4,4 @@ Welcome to the LineX documentation! Here you can find useful guides and tricks t
 
 - [✨ Getting Started Guide](https://google.com)
 - [🔥 Learn The Basics](https://google.com)
+- [🚩 Tutorials](https://google.com)
